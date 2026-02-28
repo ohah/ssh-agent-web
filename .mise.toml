@@ -1,0 +1,5 @@
+[tools]
+bun = "latest"
+
+[env]
+# Optional: add other tools if needed

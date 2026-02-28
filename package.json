@@ -1,0 +1,23 @@
+{
+  "name": "ssh-agent-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "bun run --filter=ssh-agent-web-server dev & bun run --filter=ssh-agent-web dev",
+    "dev:server": "bun run --filter=ssh-agent-web-server dev",
+    "dev:web": "bun run --filter=ssh-agent-web dev",
+    "build": "bun run --filter=ssh-agent-web-server build && bun run --filter=ssh-agent-web build",
+    "lint": "oxlint .",
+    "format": "oxfmt ."
+  },
+  "devDependencies": {
+    "oxfmt": "^0.14.0",
+    "oxlint": "^1.29.0"
+  },
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  }
+}
